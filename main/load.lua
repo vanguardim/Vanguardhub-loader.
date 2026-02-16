@@ -2,7 +2,7 @@ local Luna = loadstring(game:HttpGet("https://raw.githubusercontent.com/Nebula-S
 
 local Window = Luna:CreateWindow({
     Name = "VanGuard Hub'a Hoş Geldiniz!",
-    LogoID = "82795327169782",
+    LogoID = "137632298934846",
     LoadingEnabled = true,
     LoadingTitle = "VanGuard Hub Yükleniyor...",
     LoadingSubtitle = "by VanGuard Hub Developer Team",
